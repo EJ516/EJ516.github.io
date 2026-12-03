@@ -1,0 +1,280 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>遠藤 潤人 | WISS2026 デモ 3-B36</title>
+<meta name="description" content="北海道情報大学 学部3年 遠藤潤人。AIキャラの振る舞いを、その場で組み立てるシステムの研究。WISS2026 デモ発表 12/11（金）ブース 3-B36。">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://ej516.github.io/">
+<meta property="og:title" content="遠藤 潤人 | WISS2026 デモ 3-B36">
+<meta property="og:description" content="AIキャラの振る舞いを、その場で組み立てるシステムの研究。WISS2026 デモ発表 12/11（金）ブース 3-B36。">
+<meta property="og:image" content="https://ej516.github.io/assets/og.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#fbf7f1">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=BIZ+UDPGothic:wght@400;700&display=swap" rel="stylesheet">
+<style>
+:root {
+  --bg: #fbf7f1;
+  --card: #ffffff;
+  --ink: #2b3555;
+  --sub: #6d6a80;
+  --line: #e8e1d6;
+  --teal: #3f9aa2;
+  --in: #ee6f96;      /* 内的 */
+  --out: #8876f2;     /* 外的 */
+  --act: #12a88a;     /* 行為 */
+  --in-bg: #fde8ef;
+  --out-bg: #ece8fd;
+  --act-bg: #ddf4ee;
+  color-scheme: light;
+}
+* { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; }
+body {
+  margin: 0; background: var(--bg); color: var(--ink);
+  font-family: "BIZ UDPGothic", "Hiragino Sans", "Yu Gothic UI", "Meiryo", sans-serif;
+  line-height: 1.8; font-size: 16px;
+}
+img, video { display: block; max-width: 100%; height: auto; }
+a { color: var(--teal); }
+.wrap { max-width: 880px; margin: 0 auto; padding: 0 16px; }
+
+/* ---------- 頭 ---------- */
+.hero { position: relative; overflow: hidden; padding: 28px 0 8px; }
+.hero::before {
+  content: ""; position: absolute; inset: -40% -30% auto auto; width: 620px; height: 620px; border-radius: 50%;
+  background: radial-gradient(circle at 40% 40%, #fbd9e6 0%, #e9defc 55%, rgba(233,222,252,0) 72%);
+  z-index: 0;
+}
+.hero .wrap { position: relative; z-index: 1; display: grid; grid-template-columns: 1fr 38%; gap: 4px; align-items: end; }
+.eyebrow { display: inline-flex; gap: 8px; align-items: center; font-size: 13px; font-weight: 700; letter-spacing: .08em; color: var(--sub); }
+.eyebrow b { background: var(--ink); color: #fff; padding: 2px 10px; border-radius: 999px; letter-spacing: .04em; }
+h1 { margin: 10px 0 0; font-size: 40px; white-space: nowrap; line-height: 1.15; letter-spacing: .06em; }
+.kana { margin: 4px 0 0; font-size: 14px; color: var(--sub); letter-spacing: .3em; }
+.aff { margin: 14px 0 0; font-size: 17px; font-weight: 700; }
+.aff span { color: var(--sub); font-weight: 400; margin: 0 6px; }
+.aff i { font-style: normal; white-space: nowrap; }
+.tags { display: flex; flex-wrap: wrap; gap: 8px; margin: 12px 0 0; padding: 0; list-style: none; }
+.tags li { font-size: 14px; font-weight: 700; padding: 3px 12px; border-radius: 999px; background: #fff; border: 1.5px solid var(--line); }
+.hero-fig { justify-self: end; width: 100%; margin: 0 -8px 0 0; }
+.hero-fig img { width: 100%; filter: drop-shadow(0 10px 24px rgba(136,118,242,.18)); }
+
+.booth {
+  position: relative; z-index: 2; margin: -6px auto 0; max-width: 880px; padding: 0 16px;
+}
+.booth-card {
+  display: grid; grid-template-columns: auto 1fr; gap: 4px 18px; align-items: center;
+  background: var(--ink); color: #fff; border-radius: 18px; padding: 18px 20px;
+  box-shadow: 0 12px 30px rgba(43,53,85,.18);
+}
+.booth-card .lbl { font-size: 13px; opacity: .75; letter-spacing: .1em; }
+.booth-card .num { font-size: 44px; font-weight: 700; line-height: 1; letter-spacing: .04em; }
+.booth-card .when { grid-column: 2; grid-row: 1 / span 2; font-size: 15px; line-height: 1.6; border-left: 1px solid rgba(255,255,255,.25); padding-left: 18px; }
+.booth-card .when strong { display: block; font-size: 19px; }
+
+/* ---------- 節 ---------- */
+section { padding: 44px 0 8px; }
+h2 { margin: 0 0 16px; font-size: 22px; letter-spacing: .04em; display: flex; align-items: center; gap: 10px; }
+h2::before { content: ""; width: 6px; height: 22px; border-radius: 3px; background: linear-gradient(var(--in), var(--out) 50%, var(--act)); }
+p { margin: 0 0 14px; }
+.lead { font-size: 18px; font-weight: 700; line-height: 1.7; }
+.muted { color: var(--sub); font-size: 14px; }
+
+.video { border-radius: 16px; overflow: hidden; background: #000; box-shadow: 0 10px 28px rgba(43,53,85,.14); aspect-ratio: 16 / 9; }
+.video video { width: 100%; height: 100%; }
+
+.paper { background: var(--card); border: 1px solid var(--line); border-radius: 14px; padding: 14px 16px; margin: 0 0 18px; }
+.paper .t { font-weight: 700; font-size: 16px; line-height: 1.6; }
+.paper .a { font-size: 14px; color: var(--sub); margin-top: 4px; }
+
+/* ---------- 3 つの層 ---------- */
+.layers { display: grid; grid-template-columns: 1fr; gap: 10px; margin: 0 0 22px; padding: 0; list-style: none; }
+.layers li { display: grid; grid-template-columns: 64px 1fr; gap: 12px; align-items: center; background: var(--card); border: 1px solid var(--line); border-radius: 14px; padding: 10px 14px; }
+.layers .chip { text-align: center; color: #fff; font-weight: 700; border-radius: 10px; padding: 4px 0; font-size: 15px; }
+.layers .in .chip { background: var(--in); }
+.layers .out .chip { background: var(--out); }
+.layers .act .chip { background: var(--act); }
+.layers .d { font-size: 15px; line-height: 1.6; }
+
+.build { background: var(--card); border: 1px solid var(--line); border-radius: 18px; padding: 18px 14px 16px; }
+.build .say { text-align: center; margin: 0 0 14px; }
+.build .say span { display: inline-block; background: var(--ink); color: #fff; font-weight: 700; font-size: 18px; padding: 4px 16px; border-radius: 8px; }
+.cards { display: grid; grid-template-columns: repeat(3, 1fr); gap: 8px; }
+.card { border-radius: 12px; overflow: hidden; border: 2px solid; display: flex; flex-direction: column; }
+.card.in { border-color: var(--in); background: var(--in-bg); }
+.card.out { border-color: var(--out); background: var(--out-bg); }
+.card.act { border-color: var(--act); background: var(--act-bg); }
+.card .hd { color: #fff; font-weight: 700; font-size: 14px; padding: 4px 4px 6px; display: flex; flex-direction: column; gap: 2px; align-items: center; line-height: 1.4; }
+.card.in .hd { background: var(--in); } .card.out .hd { background: var(--out); } .card.act .hd { background: var(--act); }
+.card .hd small { background: rgba(255,255,255,.92); border-radius: 999px; padding: 0 7px; font-size: 11px; white-space: nowrap; }
+.card.in .hd small { color: var(--in); } .card.out .hd small { color: var(--out); } .card.act .hd small { color: var(--act); }
+.card img { width: 100%; aspect-ratio: 480 / 512; object-fit: cover; }
+.card .bits { display: flex; gap: 4px; padding: 6px; justify-content: center; }
+.bit { width: 16px; height: 16px; border-radius: 4px; display: grid; place-items: center; color: #fff; font-size: 12px; font-weight: 700; line-height: 1; }
+.card.in .bit { background: var(--in); } .card.out .bit { background: var(--out); } .card.act .bit { background: var(--act); }
+.arrow { text-align: center; font-weight: 700; color: var(--sub); margin: 12px 0 6px; font-size: 14px; }
+.arrow::before { content: "▼"; display: block; color: var(--out); font-size: 14px; line-height: 1.2; }
+.whole { width: min(52%, 260px); margin: 0 auto; }
+.note { margin: 12px 0 0; font-size: 13px; color: var(--sub); line-height: 1.7; }
+
+/* 見えたら組み上がる（動きを減らす設定の人には止める） */
+.js .card, .js .bit, .js .arrow, .js .whole { opacity: 0; transform: translateY(10px); transition: opacity .5s ease, transform .5s ease; }
+.js .build.on .card, .js .build.on .bit, .js .build.on .arrow, .js .build.on .whole { opacity: 1; transform: none; }
+.js .build.on .card.out { transition-delay: .15s; } .js .build.on .card.act { transition-delay: .3s; }
+.js .build.on .bit { transition-delay: calc(.6s + var(--i) * .18s); }
+.js .build.on .arrow { transition-delay: 1.5s; } .js .build.on .whole { transition-delay: 1.75s; }
+@media (prefers-reduced-motion: reduce) { .js .card, .js .bit, .js .arrow, .js .whole { opacity: 1; transform: none; transition: none; } }
+
+.demo { display: grid; gap: 10px; }
+.demo .step { display: grid; grid-template-columns: 36px 1fr; gap: 12px; align-items: start; background: var(--card); border: 1px solid var(--line); border-radius: 14px; padding: 12px 14px; }
+.demo .n { width: 36px; height: 36px; border-radius: 50%; background: var(--in-bg); color: var(--in); display: grid; place-items: center; font-weight: 700; }
+
+.links { display: grid; gap: 10px; padding: 0; margin: 0; list-style: none; }
+.links a { display: flex; justify-content: space-between; align-items: center; gap: 12px; background: var(--card); border: 1px solid var(--line); border-radius: 14px; padding: 14px 16px; color: var(--ink); text-decoration: none; font-weight: 700; }
+.links a span { color: var(--sub); font-weight: 400; font-size: 14px; overflow-wrap: anywhere; text-align: right; }
+.links a:hover { border-color: var(--teal); }
+
+footer { margin: 48px 0 0; padding: 22px 0 36px; border-top: 1px solid var(--line); font-size: 12px; color: var(--sub); line-height: 1.8; }
+
+@media (min-width: 720px) {
+  .hero { padding-top: 44px; }
+  .hero .wrap { grid-template-columns: 1.2fr 1fr; }
+  .hero-fig { max-width: 320px; margin: 0; }
+  h1 { font-size: 56px; }
+  .booth-card { padding: 20px 28px; }
+  .booth-card .num { font-size: 52px; }
+  .layers { grid-template-columns: repeat(3, 1fr); }
+  .layers li { grid-template-columns: 1fr; text-align: left; }
+  .layers .chip { width: 72px; }
+  .build { padding: 24px; }
+  .cards { gap: 14px; max-width: 640px; margin: 0 auto; }
+  .card .hd { font-size: 15px; }
+  .card .hd small { font-size: 12px; }
+  .demo { grid-template-columns: repeat(3, 1fr); }
+  .demo .step { grid-template-columns: 1fr; }
+}
+</style>
+</head>
+<body>
+
+<header class="hero">
+  <div class="wrap">
+    <div>
+      <div class="eyebrow"><b>WISS2026</b>デモ発表</div>
+      <h1>遠藤 潤人</h1>
+      <p class="kana">えんどう じゅんと</p>
+      <p class="aff"><i>北海道情報大学</i><span>/</span><i>学部 3 年</i></p>
+      <ul class="tags">
+        <li>WISS 初参加</li>
+        <li>AIキャラの振る舞い</li>
+      </ul>
+    </div>
+    <div class="hero-fig"><img src="assets/hero.webp" width="720" height="789" alt="研究で動かしている AI キャラクター（白い髪の女の子）が、うれしそうに笑っている絵"></div>
+  </div>
+</header>
+
+<div class="booth">
+  <div class="booth-card">
+    <div class="lbl">ブース</div>
+    <div class="when"><strong>12/11（金）</strong>3 日目<br>デモ発表（三国）</div>
+    <div class="num">3-B36</div>
+  </div>
+</div>
+
+<main class="wrap">
+
+  <section id="video">
+    <h2>20 秒で見る</h2>
+    <div class="video">
+      <video src="assets/preview.mp4" poster="assets/poster.jpg" controls muted playsinline preload="metadata" width="1280" height="720"></video>
+    </div>
+    <p class="muted" style="margin-top:10px">WISS2026 のデモプレビューの動画です（音はありません）。</p>
+  </section>
+
+  <section id="research">
+    <h2>研究のこと</h2>
+    <div class="paper">
+      <div class="t">AIキャラクターのためのリアルタイムなふるまい組み立てシステムの提案</div>
+      <div class="a">遠藤 潤人，小野 良太（北海道情報大学）</div>
+    </div>
+    <p class="lead">AIキャラの振る舞いを、セリフの区切りごとに、その場で組み立てるシステムを作っています。</p>
+    <p>人の振る舞いには、いくつもの意味が同時に重なっています。緊張しているのに、笑顔を作ってあいさつする。そんな時、体には「緊張」と「笑顔を作る」と「あいさつ」が一度に出ます。</p>
+    <p>体でする振る舞いの数は限られていますが、そこに込められる意味は無数にあります。この研究では、全身の動きを丸ごと作り置きするのではなく、体の場所ごとの細かい振る舞いを、その場の意味に合わせて選び、組み合わせます。</p>
+  </section>
+
+  <section id="layers">
+    <h2>3 つの層から組み立てる</h2>
+    <ul class="layers">
+      <li class="in"><div class="chip">内的</div><div class="d">気持ちと体<br><span class="muted">感情・気分・体の感じ</span></div></li>
+      <li class="out"><div class="chip">外的</div><div class="d">相手や場に対する<br>構えと見せ方</div></li>
+      <li class="act"><div class="chip">行為</div><div class="d">体やことばで<br>する事</div></li>
+    </ul>
+
+    <div class="build" id="build">
+      <p class="say"><span>こんにちは！</span></p>
+      <div class="cards">
+        <div class="card in">
+          <div class="hd">内的<small>緊張</small></div>
+          <img src="assets/layer_0.webp" width="480" height="512" alt="内的の層だけの体。汗が浮かび、頬が赤い">
+          <div class="bits"><span class="bit" style="--i:0">+</span><span class="bit" style="--i:1">+</span><span class="bit" style="--i:2">+</span></div>
+        </div>
+        <div class="card out">
+          <div class="hd">外的<small>かわいく見せる</small></div>
+          <img src="assets/layer_1.webp" width="480" height="512" alt="外的の層だけの体。目を細めてにっこりしている">
+          <div class="bits"><span class="bit" style="--i:3">+</span><span class="bit" style="--i:4">+</span></div>
+        </div>
+        <div class="card act">
+          <div class="hd">行為<small>挨拶</small></div>
+          <img src="assets/layer_2.webp" width="480" height="512" alt="行為の層だけの体。お辞儀をしている">
+          <div class="bits"><span class="bit" style="--i:5">+</span></div>
+        </div>
+      </div>
+      <div class="arrow">重ねて、1 つの振る舞いに</div>
+      <img class="whole" src="assets/whole.webp" width="720" height="796" alt="3 つの層を重ねた体。汗をかき頬を赤くしながら、にっこりしている">
+      <p class="note">「+」1 つが、体の場所ごとの細かい振る舞い 1 つです。この図はデモプレビューの動画と同じ、説明のために作った見本で、システムが選んだ結果ではありません。</p>
+    </div>
+  </section>
+
+  <section id="demo">
+    <h2>ブースでできること</h2>
+    <div class="demo">
+      <div class="step"><div class="n">1</div><div>配信画面のようなデモに、コメントを打って送ります。</div></div>
+      <div class="step"><div class="n">2</div><div>キャラが返事をしながら、その場で組み立てた振る舞いで反応します。</div></div>
+      <div class="step"><div class="n">3</div><div>どんな意味を重ねて動いたのか、ブースでお話しします。</div></div>
+    </div>
+  </section>
+
+  <section id="links">
+    <h2>リンク</h2>
+    <ul class="links">
+      <li><a href="https://github.com/EJ516">GitHub<span>github.com/EJ516</span></a></li>
+      <li><a href="https://www.wiss.org/WISS2026/">WISS2026<span>wiss.org/WISS2026</span></a></li>
+    </ul>
+  </section>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    キャラクターの Live2D モデル：イラスト 多屋，モデリング 貓橋 AzuSa<br>
+    © 2026 遠藤 潤人
+  </div>
+</footer>
+
+<script>
+  // 図が見えたら組み上げる（IntersectionObserver が無い時はそのまま見せる）
+  (function () {
+    var b = document.getElementById('build');
+    if (!('IntersectionObserver' in window)) return;
+    document.documentElement.classList.add('js');
+    var io = new IntersectionObserver(function (es) {
+      es.forEach(function (e) { if (e.isIntersecting) { b.classList.add('on'); io.disconnect(); } });
+    }, { threshold: 0.25 });
+    io.observe(b);
+  })();
+</script>
+</body>
+</html>
