@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>活動 | 遠藤 潤人</title>
-<meta name="description" content="遠藤潤人が研究のほかにしている事（ゲームのイベント・学祭でのガンコンの展示）。">
+<meta name="description" content="遠藤潤人の活動（研究・イベント・展示）。">
 <meta name="theme-color" content="#fbf7f1">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -17,44 +17,63 @@
   <div class="in">
     <a class="home" href="./">遠藤 潤人</a>
     <ul>
-      <li><a href="wiss2026/">研究</a></li>
-      <li><a href="works.html" aria-current="page">活動</a></li>
       <li><a href="about.html">自己紹介</a></li>
+      <li><a href="works.html" aria-current="page">活動</a></li>
     </ul>
   </div>
 </nav>
 
 <main class="wrap">
-  <header class="pagehead" style="--c: var(--teal)">
+  <header class="pagehead" style="--c: var(--out)">
+    <ol class="crumbs"><li><a href="./">トップ</a></li><li>活動</li></ol>
     <div class="kicker">WORKS</div>
     <h1>活動</h1>
   </header>
 
-  <section>
-    <div class="works">
-      <article class="work" id="game">
-        <h3>ゲームのイベント</h3>
-        <p class="meta">（いつ・どこで）</p>
-        <div class="todo"><b>ここに</b><br>何のイベントで、遠藤さんが何をしたか。</div>
-        <figure class="photo todo"><div><b>写真</b><br>イベントの写真</div></figure>
-      </article>
-      <article class="work" id="guncon">
-        <h3>ガンコンを作って学祭で展示</h3>
-        <p class="meta">（何年の学祭か）</p>
-        <div class="todo"><b>ここに</b><br>どんなガンコンか・何で作ったか・どんな遊びだったか・来た人の様子。</div>
-        <figure class="photo todo"><div><b>写真</b><br>ガンコンや展示の写真</div></figure>
-      </article>
-    </div>
+  <section id="research">
+    <div class="cat" style="--c: var(--out)"><h2>研究</h2><span class="en">RESEARCH</span></div>
+    <div class="todo"><b>ここに</b><br>研究のひとこと紹介（ゼミで何を研究しているか）。</div>
+    <a class="feature" href="wiss2026/">
+      <div class="pic"><img src="assets/whole.webp" width="720" height="796" alt="3 つの層を重ねて動く AI キャラクター"></div>
+      <div class="body">
+        <div class="k">WISS2026 デモ発表・2026/12</div>
+        <div class="t">AIキャラクターのためのリアルタイムなふるまい組み立てシステムの提案</div>
+        <p class="d">セリフの区切りごとに、3 つの層から意味を選び、体の場所ごとの細かい振る舞いを組み合わせて動かします。</p>
+        <span class="more">WISS2026 のページへ →</span>
+      </div>
+    </a>
+  </section>
+
+  <section id="event">
+    <div class="cat" style="--c: var(--in)"><h2>イベント</h2><span class="en">EVENT</span></div>
+    <article class="work">
+      <h3>ゲームのイベント</h3>
+      <p class="meta">（いつ・どこで）</p>
+      <div class="todo"><b>ここに</b><br>何のイベントで、何をしたか。</div>
+      <figure class="photo todo"><div><b>写真</b><br>イベントの写真</div></figure>
+    </article>
+  </section>
+
+  <section id="exhibit">
+    <div class="cat" style="--c: var(--act)"><h2>展示</h2><span class="en">EXHIBIT</span></div>
+    <article class="work">
+      <h3>ガンコンを作って学祭で展示</h3>
+      <p class="meta">（何年の学祭か）</p>
+      <div class="todo"><b>ここに</b><br>どんなガンコンか・何で作ったか・どんな遊びだったか・来た人の様子。</div>
+      <figure class="photo todo"><div><b>写真</b><br>ガンコンや展示の写真</div></figure>
+    </article>
   </section>
 
   <nav class="pager" aria-label="前後のページ">
-    <a href="wiss2026/"><small>前へ</small>← 研究</a>
-    <a class="next" href="about.html"><small>次へ</small>自己紹介 →</a>
+    <a href="about.html"><small>前へ</small>← 自己紹介</a>
   </nav>
 </main>
 
 <footer>
-  <div class="wrap">© 2026 遠藤 潤人</div>
+  <div class="wrap">
+    キャラクターの Live2D モデル：イラスト 多屋，モデリング 貓橋 AzuSa<br>
+    © 2026 遠藤 潤人
+  </div>
 </footer>
 </body>
 </html>

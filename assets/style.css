@@ -191,6 +191,13 @@ section { scroll-margin-top: 56px; }
 .pagehead .kicker { font-size: 13px; font-weight: 700; letter-spacing: .1em; color: var(--c, var(--teal)); }
 .pagehead h1 { font-size: 32px; white-space: normal; margin-top: 4px; }
 .pagehead p { color: var(--sub); margin: 8px 0 0; }
+.crumbs { display: flex; flex-wrap: wrap; gap: 4px 6px; margin: 0 0 10px; padding: 0; list-style: none; font-size: 13px; color: var(--sub); }
+.crumbs li + li::before { content: "›"; margin-right: 6px; color: #b9b2a6; }
+.crumbs a { color: var(--sub); text-decoration: none; border-bottom: 1px solid var(--line); }
+.crumbs a:hover { color: var(--ink); }
+.cat { margin: 0 0 12px; display: flex; align-items: baseline; gap: 10px; }
+.cat h2 { margin: 0; }
+.cat .en { font-size: 12px; font-weight: 700; letter-spacing: .1em; color: var(--c, var(--teal)); }
 .pagehead h1.long { font-size: clamp(24px, 6.6vw, 40px); line-height: 1.35; letter-spacing: .02em; }
 .booth-card .when { white-space: nowrap; }
 @media (max-width: 400px) { .booth-card { gap: 4px 14px; padding: 16px; } .booth-card .num { font-size: 38px; } .booth-card .when { font-size: 14px; padding-left: 14px; } .booth-card .when strong { font-size: 17px; } }
