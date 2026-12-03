@@ -3,47 +3,72 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>しくみ | 遠藤 潤人</title>
-<meta name="description" content="AIキャラの振る舞いを、3つの層から、その場で組み立てるしくみの概要。">
+<title>WISS2026 デモ 3-B36 | 遠藤 潤人</title>
+<meta name="description" content="WISS2026 デモ発表 12/11（金）ブース 3-B36。AIキャラの振る舞いを、その場で組み立てるシステム。">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://ej516.github.io/wiss2026/">
+<meta property="og:title" content="WISS2026 デモ 3-B36 | 遠藤 潤人">
+<meta property="og:description" content="コメントを打つと、AIキャラが返事をしながら、その場で組み立てた振る舞いで反応します。">
+<meta property="og:image" content="https://ej516.github.io/assets/og.jpg">
+<meta name="twitter:card" content="summary_large_image">
 <meta name="theme-color" content="#fbf7f1">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=BIZ+UDPGothic:wght@400;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="assets/style.css">
+<link rel="stylesheet" href="../assets/style.css">
 </head>
 <body>
 
 <nav class="bar" aria-label="ページ">
   <div class="in">
-    <a class="home" href="./">遠藤 潤人</a>
+    <a class="home" href="../">遠藤 潤人</a>
     <ul>
-      <li><a href="about.html">自己紹介</a></li>
-      <li><a href="demo.html">今回のデモ</a></li>
-      <li><a href="how.html" aria-current="page">しくみ</a></li>
-      <li><a href="works.html">ほかにしている事</a></li>
+      <li><a href="./" aria-current="page">研究</a></li>
+      <li><a href="../works.html">活動</a></li>
+      <li><a href="../about.html">自己紹介</a></li>
     </ul>
   </div>
 </nav>
 
 <main class="wrap">
-  <header class="pagehead" style="--c: var(--act)">
-    <div class="kicker">HOW</div>
-    <h1>しくみ</h1>
+  <header class="pagehead" style="--c: var(--out)">
+    <div class="kicker">WISS2026 デモ発表</div>
+    <h1 class="long">AIキャラの振る舞いを、<br>その場で組み立てる</h1>
   </header>
 
-  <section>
-    <div class="todo"><b>メモ</b><br>ポスターの中身が決まったら、このページをそれに合わせます。今は予稿の題と、デモプレビューと同じ細かさの説明です。</div>
+  <div class="booth" style="padding:0;margin:20px 0 0">
+    <div class="booth-card">
+      <div class="lbl">ブース</div>
+      <div class="when"><strong>12/11（金）</strong>3 日目<br>デモ発表（三国）</div>
+      <div class="num">3-B36</div>
+    </div>
+  </div>
+
+  <section id="demo">
+    <h2>今回のデモ</h2>
+    <p class="lead">配信画面のようなデモにコメントを打つと、AI キャラが返事をしながら、その場で組み立てた振る舞いで反応します。</p>
+    <div class="video">
+      <video src="../assets/preview.mp4" poster="../assets/poster.jpg" controls muted playsinline preload="metadata" width="1280" height="720"></video>
+    </div>
+    <p class="muted" style="margin-top:10px">WISS2026 のデモプレビューの動画です（20 秒・音はありません）。</p>
+    <div class="demo">
+      <div class="step"><div class="n">1</div><div>配信画面のようなデモに、コメントを打って送ります。</div></div>
+      <div class="step"><div class="n">2</div><div>キャラが返事をしながら、その場で組み立てた振る舞いで反応します。</div></div>
+      <div class="step"><div class="n">3</div><div>どんな意味を重ねて動いたのか、ブースでお話しします。</div></div>
+    </div>
+  </section>
+
+  <section id="how">
+    <h2>しくみ</h2>
+    <div class="todo"><b>メモ</b><br>ポスターの中身が決まったら、この節をそれに合わせます。今は予稿の題と、デモプレビューと同じ細かさの説明です。</div>
     <div class="paper">
       <div class="t">AIキャラクターのためのリアルタイムなふるまい組み立てシステムの提案</div>
       <div class="a">遠藤 潤人，小野 良太（北海道情報大学）</div>
     </div>
-    <p class="lead">AIキャラの振る舞いを、セリフの区切りごとに、その場で組み立てるシステムを作っています。</p>
     <p>人の振る舞いには、いくつもの意味が同時に重なっています。緊張しているのに、笑顔を作ってあいさつする。そんな時、体には「緊張」と「笑顔を作る」と「あいさつ」が一度に出ます。</p>
     <p>体でする振る舞いの数は限られていますが、そこに込められる意味は無数にあります。この研究では、全身の動きを丸ごと作り置きするのではなく、体の場所ごとの細かい振る舞いを、その場の意味に合わせて選び、組み合わせます。</p>
-  </section>
 
-  <section>
-    <h2>3 つの層から組み立てる</h2>
+    <h3 style="font-size:17px;margin:26px 0 10px">3 つの層から組み立てる</h3>
     <ul class="layers">
       <li class="in"><div class="chip">内的</div><div class="d">気持ちと体<br><span class="muted">感情・気分・体の感じ</span></div></li>
       <li class="out"><div class="chip">外的</div><div class="d">相手や場に対する<br>構えと見せ方</div></li>
@@ -55,29 +80,29 @@
       <div class="cards">
         <div class="card in">
           <div class="hd">内的<small>緊張</small></div>
-          <img src="assets/layer_0.webp" width="480" height="512" alt="内的の層だけの体。汗が浮かび、頬が赤い">
+          <img src="../assets/layer_0.webp" width="480" height="512" alt="内的の層だけの体。汗が浮かび、頬が赤い">
           <div class="bits"><span class="bit" style="--i:0">+</span><span class="bit" style="--i:1">+</span><span class="bit" style="--i:2">+</span></div>
         </div>
         <div class="card out">
           <div class="hd">外的<small>かわいく見せる</small></div>
-          <img src="assets/layer_1.webp" width="480" height="512" alt="外的の層だけの体。目を細めてにっこりしている">
+          <img src="../assets/layer_1.webp" width="480" height="512" alt="外的の層だけの体。目を細めてにっこりしている">
           <div class="bits"><span class="bit" style="--i:3">+</span><span class="bit" style="--i:4">+</span></div>
         </div>
         <div class="card act">
           <div class="hd">行為<small>挨拶</small></div>
-          <img src="assets/layer_2.webp" width="480" height="512" alt="行為の層だけの体。お辞儀をしている">
+          <img src="../assets/layer_2.webp" width="480" height="512" alt="行為の層だけの体。お辞儀をしている">
           <div class="bits"><span class="bit" style="--i:5">+</span></div>
         </div>
       </div>
       <div class="arrow">重ねて、1 つの振る舞いに</div>
-      <img class="whole" src="assets/whole.webp" width="720" height="796" alt="3 つの層を重ねた体。汗をかき頬を赤くしながら、にっこりしている">
+      <img class="whole" src="../assets/whole.webp" width="720" height="796" alt="3 つの層を重ねた体。汗をかき頬を赤くしながら、にっこりしている">
       <p class="note">「+」1 つが、体の場所ごとの細かい振る舞い 1 つです。この図はデモプレビューの動画と同じ、説明のために作った見本で、システムが選んだ結果ではありません。</p>
     </div>
   </section>
 
   <nav class="pager" aria-label="前後のページ">
-    <a href="demo.html"><small>前へ</small>← 今回のデモ</a>
-    <a class="next" href="works.html"><small>次へ</small>ほかにしている事 →</a>
+    <a href="../"><small>戻る</small>← トップ</a>
+    <a class="next" href="../works.html"><small>次へ</small>活動 →</a>
   </nav>
 </main>
 

@@ -162,7 +162,27 @@ section { scroll-margin-top: 56px; }
 .bar { position: sticky; top: 0; z-index: 6; background: rgba(251,247,241,.94); backdrop-filter: blur(8px); -webkit-backdrop-filter: blur(8px); border-bottom: 1px solid var(--line); }
 .bar .in { max-width: 880px; margin: 0 auto; padding: 8px 16px; display: flex; align-items: center; gap: 10px; }
 .bar .home { font-weight: 700; color: var(--ink); text-decoration: none; white-space: nowrap; font-size: 15px; }
-.bar .home::before { content: "←"; margin-right: 6px; color: var(--sub); }
+.bar .home::before { content: ""; display: inline-block; width: 10px; height: 10px; border-radius: 3px; margin-right: 8px; background: linear-gradient(135deg, var(--in), var(--out) 50%, var(--act)); }
+
+/* ---------- WISS2026 の案内（トップの上・会期の間だけ） ---------- */
+.notice { display: grid; grid-template-columns: 1fr auto; gap: 2px 14px; align-items: center; text-decoration: none; color: #fff; background: var(--ink); border-radius: 16px; padding: 14px 18px; margin: 18px 0 0; box-shadow: 0 10px 26px rgba(43,53,85,.16); }
+.notice .k { font-size: 12px; font-weight: 700; letter-spacing: .1em; opacity: .75; }
+.notice .t { font-size: 17px; font-weight: 700; line-height: 1.5; }
+.notice .t b { font-size: 22px; letter-spacing: .03em; margin-left: 4px; }
+.notice .ar { grid-column: 2; grid-row: 1 / span 2; font-size: 22px; }
+.notice:hover { background: #36426a; }
+
+/* ---------- 研究のカード（絵つき） ---------- */
+.feature { display: grid; grid-template-columns: 1fr; text-decoration: none; color: var(--ink); background: var(--card); border: 1px solid var(--line); border-radius: 18px; overflow: hidden; transition: transform .2s, border-color .2s; }
+.feature:hover { transform: translateY(-2px); border-color: var(--out); }
+.feature .pic { background: radial-gradient(circle at 50% 60%, #fbd9e6 0%, #e9defc 60%, #f4effb 100%); display: grid; place-items: end center; padding-top: 14px; height: 220px; overflow: hidden; }
+.feature .pic img { width: 62%; max-width: 230px; }
+.feature .body { padding: 16px 18px 18px; }
+.feature .k { font-size: 12px; font-weight: 700; letter-spacing: .1em; color: var(--out); }
+.feature .t { font-size: 19px; font-weight: 700; line-height: 1.5; margin: 2px 0 6px; }
+.feature .d { font-size: 14px; color: var(--sub); line-height: 1.7; margin: 0; }
+.feature .more { display: inline-block; margin-top: 10px; font-size: 14px; font-weight: 700; color: var(--out); }
+@media (min-width: 720px) { .feature { grid-template-columns: 300px 1fr; } .feature .pic { height: auto; min-height: 240px; } .feature .body { align-self: center; padding: 22px 26px; } }
 .bar ul { display: flex; gap: 6px; overflow-x: auto; margin: 0 0 0 auto; padding: 0; list-style: none; scrollbar-width: none; }
 .bar ul::-webkit-scrollbar { display: none; }
 .bar ul a { display: block; white-space: nowrap; font-size: 13px; font-weight: 700; color: var(--ink); text-decoration: none; padding: 3px 11px; border-radius: 999px; border: 1.5px solid var(--line); background: #fff; }
@@ -171,6 +191,9 @@ section { scroll-margin-top: 56px; }
 .pagehead .kicker { font-size: 13px; font-weight: 700; letter-spacing: .1em; color: var(--c, var(--teal)); }
 .pagehead h1 { font-size: 32px; white-space: normal; margin-top: 4px; }
 .pagehead p { color: var(--sub); margin: 8px 0 0; }
+.pagehead h1.long { font-size: clamp(24px, 6.6vw, 40px); line-height: 1.35; letter-spacing: .02em; }
+.booth-card .when { white-space: nowrap; }
+@media (max-width: 400px) { .booth-card { gap: 4px 14px; padding: 16px; } .booth-card .num { font-size: 38px; } .booth-card .when { font-size: 14px; padding-left: 14px; } .booth-card .when strong { font-size: 17px; } }
 .pagehead + section { padding-top: 26px; }
 .pager { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; margin: 40px 0 0; }
 .pager a { display: block; text-decoration: none; color: var(--ink); background: var(--card); border: 1px solid var(--line); border-radius: 14px; padding: 12px 14px; font-weight: 700; font-size: 15px; }
