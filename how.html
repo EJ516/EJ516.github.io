@@ -1,0 +1,104 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>しくみ | 遠藤 潤人</title>
+<meta name="description" content="AIキャラの振る舞いを、3つの層から、その場で組み立てるしくみの概要。">
+<meta name="theme-color" content="#fbf7f1">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=BIZ+UDPGothic:wght@400;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+
+<nav class="bar" aria-label="ページ">
+  <div class="in">
+    <a class="home" href="./">遠藤 潤人</a>
+    <ul>
+      <li><a href="about.html">自己紹介</a></li>
+      <li><a href="demo.html">今回のデモ</a></li>
+      <li><a href="how.html" aria-current="page">しくみ</a></li>
+      <li><a href="works.html">ほかにしている事</a></li>
+    </ul>
+  </div>
+</nav>
+
+<main class="wrap">
+  <header class="pagehead" style="--c: var(--act)">
+    <div class="kicker">HOW</div>
+    <h1>しくみ</h1>
+  </header>
+
+  <section>
+    <div class="todo"><b>メモ</b><br>ポスターの中身が決まったら、このページをそれに合わせます。今は予稿の題と、デモプレビューと同じ細かさの説明です。</div>
+    <div class="paper">
+      <div class="t">AIキャラクターのためのリアルタイムなふるまい組み立てシステムの提案</div>
+      <div class="a">遠藤 潤人，小野 良太（北海道情報大学）</div>
+    </div>
+    <p class="lead">AIキャラの振る舞いを、セリフの区切りごとに、その場で組み立てるシステムを作っています。</p>
+    <p>人の振る舞いには、いくつもの意味が同時に重なっています。緊張しているのに、笑顔を作ってあいさつする。そんな時、体には「緊張」と「笑顔を作る」と「あいさつ」が一度に出ます。</p>
+    <p>体でする振る舞いの数は限られていますが、そこに込められる意味は無数にあります。この研究では、全身の動きを丸ごと作り置きするのではなく、体の場所ごとの細かい振る舞いを、その場の意味に合わせて選び、組み合わせます。</p>
+  </section>
+
+  <section>
+    <h2>3 つの層から組み立てる</h2>
+    <ul class="layers">
+      <li class="in"><div class="chip">内的</div><div class="d">気持ちと体<br><span class="muted">感情・気分・体の感じ</span></div></li>
+      <li class="out"><div class="chip">外的</div><div class="d">相手や場に対する<br>構えと見せ方</div></li>
+      <li class="act"><div class="chip">行為</div><div class="d">体やことばで<br>する事</div></li>
+    </ul>
+
+    <div class="build" id="build">
+      <p class="say"><span>こんにちは！</span></p>
+      <div class="cards">
+        <div class="card in">
+          <div class="hd">内的<small>緊張</small></div>
+          <img src="assets/layer_0.webp" width="480" height="512" alt="内的の層だけの体。汗が浮かび、頬が赤い">
+          <div class="bits"><span class="bit" style="--i:0">+</span><span class="bit" style="--i:1">+</span><span class="bit" style="--i:2">+</span></div>
+        </div>
+        <div class="card out">
+          <div class="hd">外的<small>かわいく見せる</small></div>
+          <img src="assets/layer_1.webp" width="480" height="512" alt="外的の層だけの体。目を細めてにっこりしている">
+          <div class="bits"><span class="bit" style="--i:3">+</span><span class="bit" style="--i:4">+</span></div>
+        </div>
+        <div class="card act">
+          <div class="hd">行為<small>挨拶</small></div>
+          <img src="assets/layer_2.webp" width="480" height="512" alt="行為の層だけの体。お辞儀をしている">
+          <div class="bits"><span class="bit" style="--i:5">+</span></div>
+        </div>
+      </div>
+      <div class="arrow">重ねて、1 つの振る舞いに</div>
+      <img class="whole" src="assets/whole.webp" width="720" height="796" alt="3 つの層を重ねた体。汗をかき頬を赤くしながら、にっこりしている">
+      <p class="note">「+」1 つが、体の場所ごとの細かい振る舞い 1 つです。この図はデモプレビューの動画と同じ、説明のために作った見本で、システムが選んだ結果ではありません。</p>
+    </div>
+  </section>
+
+  <nav class="pager" aria-label="前後のページ">
+    <a href="demo.html"><small>前へ</small>← 今回のデモ</a>
+    <a class="next" href="works.html"><small>次へ</small>ほかにしている事 →</a>
+  </nav>
+</main>
+
+<footer>
+  <div class="wrap">
+    キャラクターの Live2D モデル：イラスト 多屋，モデリング 貓橋 AzuSa<br>
+    © 2026 遠藤 潤人
+  </div>
+</footer>
+
+<script>
+  // 図が見えたら組み上げる（IntersectionObserver が無い時はそのまま見せる）
+  (function () {
+    var b = document.getElementById('build');
+    if (!('IntersectionObserver' in window)) return;
+    document.documentElement.classList.add('js');
+    var io = new IntersectionObserver(function (es) {
+      es.forEach(function (e) { if (e.isIntersecting) { b.classList.add('on'); io.disconnect(); } });
+    }, { threshold: 0.25 });
+    io.observe(b);
+  })();
+</script>
+</body>
+</html>
