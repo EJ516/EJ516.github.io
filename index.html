@@ -17,16 +17,6 @@
 </head>
 <body>
 
-<nav class="bar" aria-label="ページ">
-  <div class="in">
-    <a class="home" href="./" aria-current="page">遠藤 潤人</a>
-    <ul>
-      <li><a href="about.html">自己紹介</a></li>
-      <li><a href="works.html">活動</a></li>
-    </ul>
-  </div>
-</nav>
-
 <header class="hero plain">
   <div class="wrap">
     <div>
@@ -40,27 +30,20 @@
 
 <main class="wrap">
 
-  <section id="overview">
-    <div class="cat"><h2>概要</h2><span class="en">OVERVIEW</span></div>
-    <div class="summary">
-      <p>北海道情報大学 経営情報学部 システム情報学科 3 年生の遠藤 潤人です。AI キャラクターの振る舞いを研究しています。</p>
-      <p>このページでは、自己紹介と、研究・イベント・展示の活動を紹介します。</p>
-    </div>
-  </section>
-
-  <section id="about">
-    <div class="cat" style="--c: var(--in)"><h2>自己紹介</h2><span class="en">ABOUT</span></div>
-    <ul class="go stack">
-      <li><a href="about.html" style="--c: var(--in)"><span class="d">（自己紹介の概要・2 行ほど）</span><span class="more">自己紹介を見る</span><span class="ar">→</span></a></li>
+  <section class="block" id="about" style="--c: var(--in)">
+    <div class="block-head"><h2>自己紹介</h2><span class="en">ABOUT</span></div>
+    <ul class="items">
+      <li><a href="about.html#profile"><span class="t">プロフィール</span><p class="d ph">プロフィールの概要（2〜3 行）</p><span class="ar">→</span></a></li>
+      <li><a href="about.html#hobby"><span class="t">趣味</span><p class="d ph">趣味の概要（2〜3 行）</p><span class="ar">→</span></a></li>
     </ul>
   </section>
 
-  <section id="works">
-    <div class="cat" style="--c: var(--out)"><h2>活動</h2><span class="en">WORKS</span></div>
-    <ul class="go stack">
-      <li><a href="works.html#research" style="--c: var(--out)"><span class="k">RESEARCH</span><span class="t">研究</span><span class="d">AI キャラクターの振る舞いを、セリフの区切りごとにその場で組み立てるシステム。WISS2026 でデモ発表をします。</span><span class="more">研究を見る</span><span class="ar">→</span></a></li>
-      <li><a href="works.html#event" style="--c: var(--in)"><span class="k">EVENT</span><span class="t">イベント</span><span class="d">（ゲームのイベントの概要）</span><span class="more">イベントを見る</span><span class="ar">→</span></a></li>
-      <li><a href="works.html#exhibit" style="--c: var(--act)"><span class="k">EXHIBIT</span><span class="t">展示</span><span class="d">（ガンコンを作って学祭で展示した概要）</span><span class="more">展示を見る</span><span class="ar">→</span></a></li>
+  <section class="block" id="works" style="--c: var(--out)">
+    <div class="block-head"><h2>活動</h2><span class="en">WORKS</span></div>
+    <ul class="items">
+      <li><a href="works.html#research" style="--c: var(--out)"><span class="t">研究</span><p class="d">AI キャラクターの振る舞いを、セリフの区切りごとにその場で組み立てるシステム。WISS2026 でデモ発表をします。</p><span class="ar">→</span></a></li>
+      <li><a href="works.html#event" style="--c: var(--in)"><span class="t">イベント</span><p class="d ph">イベントの概要（2〜3 行）</p><span class="ar">→</span></a></li>
+      <li><a href="works.html#exhibit" style="--c: var(--act)"><span class="t">展示</span><p class="d ph">展示の概要（2〜3 行）</p><span class="ar">→</span></a></li>
     </ul>
   </section>
 

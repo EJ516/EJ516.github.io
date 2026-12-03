@@ -199,6 +199,22 @@ section { scroll-margin-top: 56px; }
 .go.stack { grid-template-columns: 1fr; }
 .go.stack .ar { grid-row: 1 / span 4; }
 .go.stack .more { grid-column: 1; font-size: 13px; font-weight: 700; color: var(--c, var(--teal)); margin-top: 6px; }
+/* ---------- トップの大きな項目（見出し → 下に縦に並ぶ概要） ---------- */
+.block { padding: 52px 0 4px; }
+.block-head { display: flex; align-items: baseline; flex-wrap: wrap; gap: 4px 14px; border-bottom: 3px solid var(--ink); padding-bottom: 10px; margin: 0; }
+.block-head h2 { font-size: 40px; line-height: 1.2; margin: 0; letter-spacing: .04em; }
+.block-head h2::before { display: none; }
+.block-head .en { font-size: 14px; font-weight: 700; letter-spacing: .16em; color: var(--c, var(--teal)); }
+.items { list-style: none; margin: 0; padding: 0; }
+.items a { display: grid; grid-template-columns: 1fr auto; gap: 8px 16px; padding: 24px 2px; border-bottom: 1px solid var(--line); text-decoration: none; color: var(--ink); }
+.items .t { grid-column: 1; display: flex; align-items: center; gap: 12px; font-size: 28px; font-weight: 700; line-height: 1.3; }
+.items .t::before { content: ""; flex: none; width: 14px; height: 14px; border-radius: 4px; background: var(--c, var(--teal)); }
+.items .d { grid-column: 1; font-size: 18px; line-height: 1.8; color: #474c63; margin: 0; padding-left: 26px; }
+.items .ph { color: #a99c86; }
+.items .ar { grid-column: 2; grid-row: 1 / span 2; align-self: center; font-size: 30px; color: var(--c, var(--teal)); transition: transform .2s; }
+.items a:hover .t { color: var(--c, var(--teal)); }
+.items a:hover .ar { transform: translateX(4px); }
+@media (min-width: 720px) { .block-head h2 { font-size: 52px; } .items .t { font-size: 32px; } .items .d { font-size: 19px; } .items a { padding: 28px 4px; } }
 .crumbs { display: flex; flex-wrap: wrap; gap: 4px 6px; margin: 0 0 10px; padding: 0; list-style: none; font-size: 13px; color: var(--sub); }
 .crumbs li + li::before { content: "›"; margin-right: 6px; color: #b9b2a6; }
 .crumbs a { color: var(--sub); text-decoration: none; border-bottom: 1px solid var(--line); }
