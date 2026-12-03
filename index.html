@@ -137,6 +137,33 @@ p { margin: 0 0 14px; }
 .links a span { color: var(--sub); font-weight: 400; font-size: 14px; overflow-wrap: anywhere; text-align: right; }
 .links a:hover { border-color: var(--teal); }
 
+/* ---------- 目次 ---------- */
+.toc { position: sticky; top: 0; z-index: 5; background: rgba(251,247,241,.92); backdrop-filter: blur(8px); -webkit-backdrop-filter: blur(8px); border-bottom: 1px solid var(--line); margin-top: 22px; }
+.toc ul { display: flex; gap: 6px; overflow-x: auto; margin: 0 auto; padding: 8px 16px; list-style: none; max-width: 880px; scrollbar-width: none; }
+.toc ul::-webkit-scrollbar { display: none; }
+.toc a { display: block; white-space: nowrap; font-size: 14px; font-weight: 700; color: var(--ink); text-decoration: none; padding: 4px 12px; border-radius: 999px; border: 1.5px solid var(--line); background: #fff; }
+.toc a:hover { border-color: var(--teal); }
+section { scroll-margin-top: 56px; }
+
+/* ---------- まだの所（下書きの間だけ） ---------- */
+.todo { border: 2px dashed #d8c9b2; border-radius: 14px; background: #fffaf2; color: #8a7a62; padding: 14px 16px; font-size: 14px; line-height: 1.7; margin: 0 0 14px; }
+.todo b { display: inline-block; font-size: 12px; background: #e9dcc6; color: #6f5f46; border-radius: 6px; padding: 0 8px; margin-bottom: 4px; }
+.photos { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; margin: 0 0 14px; }
+.photo { aspect-ratio: 4 / 3; display: grid; place-items: center; text-align: center; margin: 0; }
+
+/* ---------- 自己紹介 ---------- */
+.facts { display: grid; grid-template-columns: auto 1fr; gap: 6px 14px; margin: 0 0 16px; padding: 14px 16px; background: var(--card); border: 1px solid var(--line); border-radius: 14px; font-size: 15px; }
+.facts dt { color: var(--sub); font-weight: 700; }
+.facts dd { margin: 0; }
+
+/* ---------- ほかの活動 ---------- */
+.works { display: grid; gap: 14px; }
+.work { background: var(--card); border: 1px solid var(--line); border-radius: 16px; padding: 16px; }
+.work h3 { margin: 0 0 4px; font-size: 18px; }
+.work .meta { font-size: 13px; color: var(--sub); margin: 0 0 10px; }
+.work .todo:last-child { margin-bottom: 0; }
+@media (min-width: 720px) { .works { grid-template-columns: 1fr 1fr; } .photos { grid-template-columns: repeat(3, 1fr); } }
+
 footer { margin: 48px 0 0; padding: 22px 0 36px; border-top: 1px solid var(--line); font-size: 12px; color: var(--sub); line-height: 1.8; }
 
 @media (min-width: 720px) {
@@ -184,18 +211,51 @@ footer { margin: 48px 0 0; padding: 22px 0 36px; border-top: 1px solid var(--lin
   </div>
 </div>
 
+<nav class="toc" aria-label="目次">
+  <ul>
+    <li><a href="#about">自己紹介</a></li>
+    <li><a href="#demo">今回のデモ</a></li>
+    <li><a href="#how">しくみ</a></li>
+    <li><a href="#works">ほかにしている事</a></li>
+    <li><a href="#links">リンク</a></li>
+  </ul>
+</nav>
+
 <main class="wrap">
 
-  <section id="video">
-    <h2>20 秒で見る</h2>
+  <section id="about">
+    <h2>自己紹介</h2>
+    <dl class="facts">
+      <dt>所属</dt><dd>北海道情報大学 経営情報学部 システム情報学科 3 年・小野ゼミ</dd>
+      <dt>研究</dt><dd>AI キャラクターの振る舞いを、その場で組み立てるシステム</dd>
+      <dt>WISS</dt><dd>今回がはじめての参加です</dd>
+    </dl>
+    <div class="todo"><b>ここに</b><br>自己紹介の文（2〜3 行）。どんな人か・なぜこの研究をしているか など。</div>
+    <h3 style="font-size:17px;margin:20px 0 8px">趣味</h3>
+    <div class="todo"><b>ここに</b><br>趣味と、ひとこと。</div>
+    <div class="photos">
+      <figure class="photo todo"><div><b>写真</b><br>趣味の写真</div></figure>
+      <figure class="photo todo"><div><b>写真</b><br>本人や活動の写真</div></figure>
+    </div>
+  </section>
+
+  <section id="demo">
+    <h2>今回のデモ</h2>
+    <p class="lead">配信画面のようなデモにコメントを打つと、AI キャラが返事をしながら、その場で組み立てた振る舞いで反応します。</p>
     <div class="video">
       <video src="assets/preview.mp4" poster="assets/poster.jpg" controls muted playsinline preload="metadata" width="1280" height="720"></video>
     </div>
-    <p class="muted" style="margin-top:10px">WISS2026 のデモプレビューの動画です（音はありません）。</p>
+    <p class="muted" style="margin-top:10px">WISS2026 のデモプレビューの動画です（20 秒・音はありません）。</p>
+    <div class="demo">
+      <div class="step"><div class="n">1</div><div>配信画面のようなデモに、コメントを打って送ります。</div></div>
+      <div class="step"><div class="n">2</div><div>キャラが返事をしながら、その場で組み立てた振る舞いで反応します。</div></div>
+      <div class="step"><div class="n">3</div><div>どんな意味を重ねて動いたのか、ブースでお話しします。</div></div>
+    </div>
   </section>
 
-  <section id="research">
-    <h2>研究のこと</h2>
+  <section id="how">
+    <h2>しくみ</h2>
+    <div class="todo"><b>メモ</b><br>ポスターの中身が決まったら、この節をそれに合わせます。今は予稿の題と、デモプレビューと同じ細かさの説明です。</div>
     <div class="paper">
       <div class="t">AIキャラクターのためのリアルタイムなふるまい組み立てシステムの提案</div>
       <div class="a">遠藤 潤人，小野 良太（北海道情報大学）</div>
@@ -203,10 +263,8 @@ footer { margin: 48px 0 0; padding: 22px 0 36px; border-top: 1px solid var(--lin
     <p class="lead">AIキャラの振る舞いを、セリフの区切りごとに、その場で組み立てるシステムを作っています。</p>
     <p>人の振る舞いには、いくつもの意味が同時に重なっています。緊張しているのに、笑顔を作ってあいさつする。そんな時、体には「緊張」と「笑顔を作る」と「あいさつ」が一度に出ます。</p>
     <p>体でする振る舞いの数は限られていますが、そこに込められる意味は無数にあります。この研究では、全身の動きを丸ごと作り置きするのではなく、体の場所ごとの細かい振る舞いを、その場の意味に合わせて選び、組み合わせます。</p>
-  </section>
 
-  <section id="layers">
-    <h2>3 つの層から組み立てる</h2>
+    <h3 style="font-size:17px;margin:26px 0 10px">3 つの層から組み立てる</h3>
     <ul class="layers">
       <li class="in"><div class="chip">内的</div><div class="d">気持ちと体<br><span class="muted">感情・気分・体の感じ</span></div></li>
       <li class="out"><div class="chip">外的</div><div class="d">相手や場に対する<br>構えと見せ方</div></li>
@@ -238,12 +296,21 @@ footer { margin: 48px 0 0; padding: 22px 0 36px; border-top: 1px solid var(--lin
     </div>
   </section>
 
-  <section id="demo">
-    <h2>ブースでできること</h2>
-    <div class="demo">
-      <div class="step"><div class="n">1</div><div>配信画面のようなデモに、コメントを打って送ります。</div></div>
-      <div class="step"><div class="n">2</div><div>キャラが返事をしながら、その場で組み立てた振る舞いで反応します。</div></div>
-      <div class="step"><div class="n">3</div><div>どんな意味を重ねて動いたのか、ブースでお話しします。</div></div>
+  <section id="works">
+    <h2>ほかにしている事</h2>
+    <div class="works">
+      <article class="work">
+        <h3>ゲームのイベント</h3>
+        <p class="meta">（いつ・どこで）</p>
+        <div class="todo"><b>ここに</b><br>何のイベントで、遠藤さんが何をしたか。</div>
+        <figure class="photo todo"><div><b>写真</b><br>イベントの写真</div></figure>
+      </article>
+      <article class="work">
+        <h3>ガンコンを作って学祭で展示</h3>
+        <p class="meta">（何年の学祭か）</p>
+        <div class="todo"><b>ここに</b><br>どんなガンコンか・何で作ったか・どんな遊びだったか・来た人の様子。</div>
+        <figure class="photo todo"><div><b>写真</b><br>ガンコンや展示の写真</div></figure>
+      </article>
     </div>
   </section>
 
