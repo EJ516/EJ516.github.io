@@ -4,126 +4,136 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>WISS2026 デモ 3-B36 | 遠藤 潤人</title>
-<meta name="description" content="WISS2026 デモ発表 12/11（金）ブース 3-B36。AIキャラの振る舞いを、その場で組み立てるシステム。">
+<meta name="description" content="WISS2026 デモ発表 12/11（金）ブース 3-B36。AIキャラクターのためのリアルタイムなふるまい組み立てシステムの提案（遠藤 潤人，小野 良太）。">
 <meta property="og:type" content="article">
 <meta property="og:url" content="https://ej516.github.io/wiss2026/">
 <meta property="og:title" content="WISS2026 デモ 3-B36 | 遠藤 潤人">
-<meta property="og:description" content="コメントを打つと、AIキャラが返事をしながら、その場で組み立てた振る舞いで反応します。">
+<meta property="og:description" content="WISS2026 デモ発表 12/11（金）ブース 3-B36。AIキャラクターのためのリアルタイムなふるまい組み立てシステムの提案。">
 <meta property="og:image" content="https://ej516.github.io/assets/og.jpg">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="theme-color" content="#fbf7f1">
+<meta name="theme-color" content="#faf8fc">
+<link rel="icon" href="../favicon.ico" sizes="32x32">
+<link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="../assets/apple-touch-icon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=BIZ+UDPGothic:wght@400;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="../assets/style.css">
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@500;700;800;900&family=Zen+Kaku+Gothic+New:wght@500;700;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../assets/site.css">
+<script src="../assets/site.js" defer></script>
 </head>
 <body>
 
 <nav class="bar" aria-label="ページ">
-  <div class="in">
-    <a class="home" href="../">遠藤 潤人</a>
+  <div class="wrap bar-in">
+    <a class="brand" href="../"><span class="mark" aria-hidden="true"><i></i><i></i><i></i></span>遠藤 潤人</a>
     <ul>
       <li><a href="../about.html">自己紹介</a></li>
-      <li><a href="../works.html" aria-current="page">活動</a></li>
+      <li><a href="../works.html" aria-current="true">活動</a></li>
     </ul>
   </div>
 </nav>
 
-<main class="wrap">
-  <header class="pagehead" style="--c: var(--out)">
-    <ol class="crumbs"><li><a href="../">トップ</a></li><li><a href="../works.html">活動</a></li><li><a href="../works.html#research">研究</a></li><li>WISS2026</li></ol>
-    <div class="kicker">WISS2026 デモ発表</div>
-    <h1 class="long">AIキャラの振る舞いを、<br>その場で組み立てる</h1>
+<main>
+  <header class="w-hero wrap">
+    <ol class="crumbs"><li><a href="../">トップ</a></li><li><a href="../works.html">活動</a></li><li><a href="../works.html#research">研究</a></li><li aria-current="page">WISS2026</li></ol>
+    <div class="w-hero-in">
+      <div class="w-text">
+        <p class="kick"><i>WISS2026</i>デモ発表</p>
+        <h1 class="w-title"><small>AIキャラクターのための</small><span>リアルタイムなふるまい</span><span>組み立てシステムの提案</span></h1>
+        <p class="w-who">遠藤 潤人，小野 良太<small>北海道情報大学</small></p>
+      </div>
+      <div class="fig w-fig">
+        <span class="arc a1"></span><span class="arc a2"></span><span class="arc a3"></span><span class="disc"></span>
+        <span class="cut"><img src="../assets/hero.webp" width="720" height="789" alt="デモで動く AI キャラクター"></span>
+      </div>
+      <div class="ticket">
+        <p class="tk-main"><span class="tk-l">ブース</span><strong class="tk-no">3-B36</strong></p>
+        <p class="tk-sub"><b>12/11（金）</b><span>3 日目・デモ発表（三国）</span></p>
+      </div>
+    </div>
   </header>
 
-  <div class="booth" style="padding:0;margin:20px 0 0">
-    <div class="booth-card">
-      <div class="lbl">ブース</div>
-      <div class="when"><strong>12/11（金）</strong>3 日目<br>デモ発表（三国）</div>
-      <div class="num">3-B36</div>
-    </div>
-  </div>
-
-  <section id="demo">
-    <h2>今回のデモ</h2>
-    <p class="lead">配信画面のようなデモにコメントを打つと、AI キャラが返事をしながら、その場で組み立てた振る舞いで反応します。</p>
-    <div class="video">
-      <video src="../assets/preview.mp4" poster="../assets/poster.jpg" controls muted playsinline preload="metadata" width="1280" height="720"></video>
-    </div>
-    <p class="muted" style="margin-top:10px">WISS2026 のデモプレビューの動画です（20 秒・音はありません）。</p>
-    <div class="demo">
-      <div class="step"><div class="n">1</div><div>配信画面のようなデモに、コメントを打って送ります。</div></div>
-      <div class="step"><div class="n">2</div><div>キャラが返事をしながら、その場で組み立てた振る舞いで反応します。</div></div>
-      <div class="step"><div class="n">3</div><div>どんな意味を重ねて動いたのか、ブースでお話しします。</div></div>
-    </div>
-  </section>
-
-  <section id="how">
-    <h2>しくみ</h2>
-    <div class="todo"><b>メモ</b><br>ポスターの中身が決まったら、この節をそれに合わせます。今は予稿の題と、デモプレビューと同じ細かさの説明です。</div>
-    <div class="paper">
-      <div class="t">AIキャラクターのためのリアルタイムなふるまい組み立てシステムの提案</div>
-      <div class="a">遠藤 潤人，小野 良太（北海道情報大学）</div>
-    </div>
-    <p>人の振る舞いには、いくつもの意味が同時に重なっています。緊張しているのに、笑顔を作ってあいさつする。そんな時、体には「緊張」と「笑顔を作る」と「あいさつ」が一度に出ます。</p>
-    <p>体でする振る舞いの数は限られていますが、そこに込められる意味は無数にあります。この研究では、全身の動きを丸ごと作り置きするのではなく、体の場所ごとの細かい振る舞いを、その場の意味に合わせて選び、組み合わせます。</p>
-
-    <h3 style="font-size:17px;margin:26px 0 10px">3 つの層から組み立てる</h3>
-    <ul class="layers">
-      <li class="in"><div class="chip">内的</div><div class="d">気持ちと体<br><span class="muted">感情・気分・体の感じ</span></div></li>
-      <li class="out"><div class="chip">外的</div><div class="d">相手や場に対する<br>構えと見せ方</div></li>
-      <li class="act"><div class="chip">行為</div><div class="d">体やことばで<br>する事</div></li>
-    </ul>
-
-    <div class="build" id="build">
-      <p class="say"><span>こんにちは！</span></p>
-      <div class="cards">
-        <div class="card in">
-          <div class="hd">内的<small>緊張</small></div>
-          <img src="../assets/layer_0.webp" width="480" height="512" alt="内的の層だけの体。汗が浮かび、頬が赤い">
-          <div class="bits"><span class="bit" style="--i:0">+</span><span class="bit" style="--i:1">+</span><span class="bit" style="--i:2">+</span></div>
-        </div>
-        <div class="card out">
-          <div class="hd">外的<small>かわいく見せる</small></div>
-          <img src="../assets/layer_1.webp" width="480" height="512" alt="外的の層だけの体。目を細めてにっこりしている">
-          <div class="bits"><span class="bit" style="--i:3">+</span><span class="bit" style="--i:4">+</span></div>
-        </div>
-        <div class="card act">
-          <div class="hd">行為<small>挨拶</small></div>
-          <img src="../assets/layer_2.webp" width="480" height="512" alt="行為の層だけの体。お辞儀をしている">
-          <div class="bits"><span class="bit" style="--i:5">+</span></div>
-        </div>
+  <section class="part wrap" id="demo" style="--c: var(--pink)">
+    <div class="part-in">
+      <div class="part-head"><h2>デモ</h2><span class="en">DEMO</span></div>
+      <div class="part-body">
+        <p class="dummy">ここにデモの説明が入ります。2〜3 行くらいの文になる想定で、文字の大きさと行の長さを見るための仮の文です。</p>
+        <figure class="media">
+          <div class="video">
+            <video src="../assets/preview.mp4" poster="../assets/poster.jpg" controls muted playsinline preload="metadata" width="1280" height="720"></video>
+          </div>
+          <figcaption class="cap">WISS2026 のデモプレビューの動画です（20 秒・音はありません）。</figcaption>
+        </figure>
       </div>
-      <div class="arrow">重ねて、1 つの振る舞いに</div>
-      <img class="whole" src="../assets/whole.webp" width="720" height="796" alt="3 つの層を重ねた体。汗をかき頬を赤くしながら、にっこりしている">
-      <p class="note">「+」1 つが、体の場所ごとの細かい振る舞い 1 つです。この図はデモプレビューの動画と同じ、説明のために作った見本で、システムが選んだ結果ではありません。</p>
     </div>
   </section>
 
-  <nav class="pager" aria-label="前後のページ">
-    <a href="../works.html#research"><small>戻る</small>← 活動（研究）</a>
-    <a class="next" href="../"><small>ポートフォリオ</small>遠藤 潤人のトップ →</a>
-  </nav>
+  <section class="part wrap" id="how" style="--c: var(--violet)">
+    <div class="part-in">
+      <div class="part-head"><h2>しくみ</h2><span class="en">HOW IT WORKS</span></div>
+      <div class="part-body">
+        <p class="dummy">ここにしくみの説明が入ります。3〜4 行くらいの文になる想定で、文字の大きさと行の長さを見るための仮の文です。</p>
+        <div class="media">
+          <h3 class="sub">3 つの層から組み立てる</h3>
+          <ul class="layers">
+            <li style="--c: var(--pink)"><b>内的</b><span>気持ちと体 <small>感情・気分・体の感じ</small></span></li>
+            <li style="--c: var(--violet)"><b>外的</b><span>相手や場に対する構えと見せ方</span></li>
+            <li style="--c: var(--teal)"><b>行為</b><span>体やことばでする事</span></li>
+          </ul>
+        </div>
+        <figure class="media">
+          <div class="build" id="build">
+            <p class="pill say">こんにちは！</p>
+            <div class="cards">
+              <div class="card in">
+                <div class="hd">内的<small>緊張</small></div>
+                <img src="../assets/layer_0.webp" width="480" height="512" alt="内的の層だけの体。汗が浮かび、頬が赤い">
+                <div class="bits"><span class="bit" style="--i:0">+</span><span class="bit" style="--i:1">+</span><span class="bit" style="--i:2">+</span></div>
+              </div>
+              <div class="card out">
+                <div class="hd">外的<small>かわいく見せる</small></div>
+                <img src="../assets/layer_1.webp" width="480" height="512" alt="外的の層だけの体。目を細めてにっこりしている">
+                <div class="bits"><span class="bit" style="--i:3">+</span><span class="bit" style="--i:4">+</span></div>
+              </div>
+              <div class="card act">
+                <div class="hd">行為<small>挨拶</small></div>
+                <img src="../assets/layer_2.webp" width="480" height="512" alt="行為の層だけの体。お辞儀をしている">
+                <div class="bits"><span class="bit" style="--i:5">+</span></div>
+              </div>
+            </div>
+            <p class="pill join">重ねて、1 つの振る舞いに</p>
+            <div class="fig">
+              <span class="arc a1"></span><span class="arc a2"></span><span class="arc a3"></span><span class="disc"></span>
+              <span class="cut"><img src="../assets/whole.webp" width="720" height="796" alt="3 つの層を重ねた体。汗をかき頬を赤くしながら、にっこりしている"></span>
+            </div>
+          </div>
+          <figcaption class="note">「+」1 つが、体の場所ごとの細かい振る舞い 1 つです。この図はデモプレビューの動画と同じ、説明のために作った見本で、システムが選んだ結果ではありません。</figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
 </main>
 
-<footer>
-  <div class="wrap">
-    キャラクターの Live2D モデル：イラスト 多屋，モデリング 貓橋 AzuSa<br>
-    © 2026 遠藤 潤人
+<nav class="next wrap" aria-label="ほかのページ">
+  <ul class="rows">
+    <li><a class="row solo" href="../works.html" style="--c: var(--violet)">
+      <span class="row-main"><small class="row-k">戻る</small><span class="row-t">活動</span></span>
+      <span class="go" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h15M13 6l6 6-6 6"/></svg></span>
+    </a></li>
+    <li><a class="row solo" href="../" style="--c: var(--pink)">
+      <span class="row-main"><small class="row-k">ポートフォリオ</small><span class="row-t">遠藤 潤人</span></span>
+      <span class="go" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h15M13 6l6 6-6 6"/></svg></span>
+    </a></li>
+  </ul>
+</nav>
+
+<footer class="foot">
+  <div class="wrap foot-in">
+    <a class="brand" href="../"><span class="mark" aria-hidden="true"><i></i><i></i><i></i></span>遠藤 潤人</a>
+    <ul class="foot-nav"><li><a href="../about.html">自己紹介</a></li><li><a href="../works.html">活動</a></li></ul>
+    <p class="credit">キャラクターの Live2D モデル：イラスト 多屋，モデリング 貓橋 AzuSa</p>
+    <p class="copy">© 2026 遠藤 潤人</p>
   </div>
 </footer>
-
-<script>
-  // 図が見えたら組み上げる（IntersectionObserver が無い時はそのまま見せる）
-  (function () {
-    var b = document.getElementById('build');
-    if (!('IntersectionObserver' in window)) return;
-    document.documentElement.classList.add('js');
-    var io = new IntersectionObserver(function (es) {
-      es.forEach(function (e) { if (e.isIntersecting) { b.classList.add('on'); io.disconnect(); } });
-    }, { threshold: 0.25 });
-    io.observe(b);
-  })();
-</script>
 </body>
 </html>

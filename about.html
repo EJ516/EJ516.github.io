@@ -4,18 +4,27 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>自己紹介 | 遠藤 潤人</title>
-<meta name="description" content="遠藤潤人（北海道情報大学 経営情報学部 システム情報学科 3年生）の自己紹介。">
-<meta name="theme-color" content="#fbf7f1">
+<meta name="description" content="遠藤 潤人（北海道情報大学 経営情報学部 システム情報学科 3 年生）の自己紹介。">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://ej516.github.io/about.html">
+<meta property="og:title" content="自己紹介 | 遠藤 潤人">
+<meta property="og:image" content="https://ej516.github.io/assets/og_top.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#faf8fc">
+<link rel="icon" href="favicon.ico" sizes="32x32">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=BIZ+UDPGothic:wght@400;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="assets/style.css">
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@500;700;800;900&family=Zen+Kaku+Gothic+New:wght@500;700;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/site.css">
+<script src="assets/site.js" defer></script>
 </head>
 <body>
 
 <nav class="bar" aria-label="ページ">
-  <div class="in">
-    <a class="home" href="./">遠藤 潤人</a>
+  <div class="wrap bar-in">
+    <a class="brand" href="./"><span class="mark" aria-hidden="true"><i></i><i></i><i></i></span>遠藤 潤人</a>
     <ul>
       <li><a href="about.html" aria-current="page">自己紹介</a></li>
       <li><a href="works.html">活動</a></li>
@@ -23,39 +32,69 @@
   </div>
 </nav>
 
-<main class="wrap">
-  <header class="pagehead" style="--c: var(--in)">
-    <ol class="crumbs"><li><a href="./">トップ</a></li><li>自己紹介</li></ol>
-    <div class="kicker">ABOUT</div>
-    <h1>自己紹介</h1>
+<main>
+  <header class="page-head wrap">
+    <ol class="crumbs"><li><a href="./">トップ</a></li><li aria-current="page">自己紹介</li></ol>
+    <div class="sec-head">
+      <p class="no"><span class="mark" aria-hidden="true"><i></i><i></i><i></i></span>01</p>
+      <h1 style="view-transition-name: h-about">自己紹介</h1>
+      <span class="en">ABOUT</span>
+    </div>
+    <nav class="jump" aria-label="このページの中">
+      <a href="#profile" style="--c: var(--pink)">プロフィール</a>
+      <a href="#hobby" style="--c: var(--teal)">趣味</a>
+    </nav>
   </header>
 
-  <section id="profile">
-    <dl class="facts">
-      <dt>所属</dt><dd>北海道情報大学 経営情報学部 システム情報学科 3 年生</dd>
-      <dt>研究</dt><dd>AI キャラクターの振る舞いを、その場で組み立てるシステム</dd>
-      <dt>WISS</dt><dd>今回がはじめての参加です</dd>
-    </dl>
-    <div class="todo"><b>ここに</b><br>自己紹介の文（2〜3 行）。どんな人か・なぜこの研究をしているか など。</div>
-  </section>
-
-  <section id="hobby">
-    <h2>趣味</h2>
-    <div class="todo"><b>ここに</b><br>趣味と、ひとこと。</div>
-    <div class="photos">
-      <figure class="photo todo"><div><b>写真</b><br>趣味の写真</div></figure>
-      <figure class="photo todo"><div><b>写真</b><br>本人や活動の写真</div></figure>
+  <section class="part wrap" id="profile" style="--c: var(--pink)">
+    <div class="part-in">
+      <div class="part-head"><h2>プロフィール</h2><span class="en">PROFILE</span></div>
+      <div class="part-body">
+        <dl class="facts">
+          <div><dt>名前</dt><dd>遠藤 潤人<small>えんどう じゅんと</small></dd></div>
+          <div><dt>所属</dt><dd><span class="nb">北海道情報大学</span> <span class="nb">経営情報学部</span> <span class="nb">システム情報学科</span> <span class="nb">3 年生</span></dd></div>
+        </dl>
+        <div class="duo">
+          <div>
+            <p class="dummy">ここに自己紹介の文が入ります。3〜4 行くらいの文になる想定で、文字の大きさと行の長さを見るための仮の文です。</p>
+            <p class="dummy">ここに自己紹介の文の続きが入ります。段落が 2 つ有る時の間の空き方を見るための仮の文です。</p>
+          </div>
+          <figure class="slot" style="aspect-ratio: 4 / 5" aria-label="写真の枠"></figure>
+        </div>
+      </div>
     </div>
   </section>
 
-  <nav class="pager" aria-label="前後のページ">
-    <a href="./"><small>戻る</small>← トップ</a>
-    <a class="next" href="works.html"><small>次へ</small>活動 →</a>
-  </nav>
+  <section class="part wrap" id="hobby" style="--c: var(--teal)">
+    <div class="part-in">
+      <div class="part-head"><h2>趣味</h2><span class="en">HOBBY</span></div>
+      <div class="part-body">
+        <p class="dummy">ここに趣味の文が入ります。3〜4 行くらいの文になる想定で、文字の大きさと行の長さを見るための仮の文です。</p>
+        <div class="gallery">
+          <figure class="slot" aria-label="写真の枠"></figure>
+          <figure class="slot" aria-label="写真の枠"></figure>
+          <figure class="slot" aria-label="写真の枠"></figure>
+        </div>
+      </div>
+    </div>
+  </section>
 </main>
 
-<footer>
-  <div class="wrap">© 2026 遠藤 潤人</div>
+<nav class="next wrap" aria-label="次のページ">
+  <ul class="rows">
+    <li><a class="row solo" href="works.html" style="--c: var(--violet)">
+      <span class="row-main"><small class="row-k">次のページ</small><span class="row-t">活動</span></span>
+      <span class="go" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h15M13 6l6 6-6 6"/></svg></span>
+    </a></li>
+  </ul>
+</nav>
+
+<footer class="foot">
+  <div class="wrap foot-in">
+    <a class="brand" href="./"><span class="mark" aria-hidden="true"><i></i><i></i><i></i></span>遠藤 潤人</a>
+    <ul class="foot-nav"><li><a href="about.html">自己紹介</a></li><li><a href="works.html">活動</a></li></ul>
+    <p class="copy">© 2026 遠藤 潤人</p>
+  </div>
 </footer>
 </body>
 </html>

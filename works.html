@@ -4,18 +4,27 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>活動 | 遠藤 潤人</title>
-<meta name="description" content="遠藤潤人の活動（研究・イベント・展示）。">
-<meta name="theme-color" content="#fbf7f1">
+<meta name="description" content="遠藤 潤人の活動（研究・イベント・展示）。">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://ej516.github.io/works.html">
+<meta property="og:title" content="活動 | 遠藤 潤人">
+<meta property="og:image" content="https://ej516.github.io/assets/og_top.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#faf8fc">
+<link rel="icon" href="favicon.ico" sizes="32x32">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=BIZ+UDPGothic:wght@400;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="assets/style.css">
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@500;700;800;900&family=Zen+Kaku+Gothic+New:wght@500;700;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/site.css">
+<script src="assets/site.js" defer></script>
 </head>
 <body>
 
 <nav class="bar" aria-label="ページ">
-  <div class="in">
-    <a class="home" href="./">遠藤 潤人</a>
+  <div class="wrap bar-in">
+    <a class="brand" href="./"><span class="mark" aria-hidden="true"><i></i><i></i><i></i></span>遠藤 潤人</a>
     <ul>
       <li><a href="about.html">自己紹介</a></li>
       <li><a href="works.html" aria-current="page">活動</a></li>
@@ -23,56 +32,90 @@
   </div>
 </nav>
 
-<main class="wrap">
-  <header class="pagehead" style="--c: var(--out)">
-    <ol class="crumbs"><li><a href="./">トップ</a></li><li>活動</li></ol>
-    <div class="kicker">WORKS</div>
-    <h1>活動</h1>
+<main>
+  <header class="page-head wrap">
+    <ol class="crumbs"><li><a href="./">トップ</a></li><li aria-current="page">活動</li></ol>
+    <div class="sec-head">
+      <p class="no"><span class="mark" aria-hidden="true"><i></i><i></i><i></i></span>02</p>
+      <h1 style="view-transition-name: h-works">活動</h1>
+      <span class="en">WORKS</span>
+    </div>
+    <nav class="jump" aria-label="このページの中">
+      <a href="#research" style="--c: var(--violet)">研究</a>
+      <a href="#event" style="--c: var(--pink)">イベント</a>
+      <a href="#exhibit" style="--c: var(--teal)">展示</a>
+    </nav>
   </header>
 
-  <section id="research">
-    <div class="cat" style="--c: var(--out)"><h2>研究</h2><span class="en">RESEARCH</span></div>
-    <div class="todo"><b>ここに</b><br>研究のひとこと紹介（ゼミで何を研究しているか）。</div>
-    <a class="feature" href="wiss2026/">
-      <div class="pic"><img src="assets/whole.webp" width="720" height="796" alt="3 つの層を重ねて動く AI キャラクター"></div>
-      <div class="body">
-        <div class="k">WISS2026 デモ発表・2026/12</div>
-        <div class="t">AIキャラクターのためのリアルタイムなふるまい組み立てシステムの提案</div>
-        <p class="d">セリフの区切りごとに、3 つの層から意味を選び、体の場所ごとの細かい振る舞いを組み合わせて動かします。</p>
-        <span class="more">WISS2026 のページへ →</span>
+  <section class="part wrap" id="research" style="--c: var(--violet)">
+    <div class="part-in">
+      <div class="part-head"><h2>研究</h2><span class="en">RESEARCH</span></div>
+      <div class="part-body">
+        <p class="dummy">ここに研究のひとこと紹介が入ります。2〜3 行くらいの文になる想定で、文字の大きさと行の長さを見るための仮の文です。</p>
+        <a class="entry" href="wiss2026/">
+          <div class="fig">
+            <span class="arc a1"></span><span class="arc a2"></span><span class="arc a3"></span><span class="disc"></span>
+            <span class="cut"><img src="assets/hero.webp" width="720" height="789" alt="デモで動く AI キャラクター"></span>
+          </div>
+          <div class="entry-body">
+            <p class="entry-meta"><b>WISS2026</b>デモ発表・2026 年 12 月</p>
+            <h3 class="entry-t"><span class="nb">AIキャラクターのための</span><span class="nb">リアルタイムなふるまい</span><span class="nb">組み立てシステムの提案</span></h3>
+            <p class="dummy">ここに概要が入ります。2〜3 行くらいの文になる想定です。</p>
+            <span class="more">WISS2026 のページへ<span class="go sm" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h15M13 6l6 6-6 6"/></svg></span></span>
+          </div>
+        </a>
       </div>
-    </a>
+    </div>
   </section>
 
-  <section id="event">
-    <div class="cat" style="--c: var(--in)"><h2>イベント</h2><span class="en">EVENT</span></div>
-    <article class="work">
-      <h3>ゲームのイベント</h3>
-      <p class="meta">（いつ・どこで）</p>
-      <div class="todo"><b>ここに</b><br>何のイベントで、何をしたか。</div>
-      <figure class="photo todo"><div><b>写真</b><br>イベントの写真</div></figure>
-    </article>
+  <section class="part wrap" id="event" style="--c: var(--pink)">
+    <div class="part-in">
+      <div class="part-head"><h2>イベント</h2><span class="en">EVENT</span></div>
+      <div class="part-body">
+        <article class="entry">
+          <figure class="slot" style="aspect-ratio: 4 / 3" aria-label="写真の枠"></figure>
+          <div class="entry-body">
+            <p class="entry-meta"><b>イベント</b><span class="dummy">いつ・どこで</span></p>
+            <h3 class="entry-t dummy">ここにイベントの名前</h3>
+            <p class="dummy">ここに説明が入ります。2〜3 行くらいの文になる想定で、文字の大きさと行の長さを見るための仮の文です。</p>
+          </div>
+        </article>
+      </div>
+    </div>
   </section>
 
-  <section id="exhibit">
-    <div class="cat" style="--c: var(--act)"><h2>展示</h2><span class="en">EXHIBIT</span></div>
-    <article class="work">
-      <h3>ガンコンを作って学祭で展示</h3>
-      <p class="meta">（何年の学祭か）</p>
-      <div class="todo"><b>ここに</b><br>どんなガンコンか・何で作ったか・どんな遊びだったか・来た人の様子。</div>
-      <figure class="photo todo"><div><b>写真</b><br>ガンコンや展示の写真</div></figure>
-    </article>
+  <section class="part wrap" id="exhibit" style="--c: var(--teal)">
+    <div class="part-in">
+      <div class="part-head"><h2>展示</h2><span class="en">EXHIBIT</span></div>
+      <div class="part-body">
+        <article class="entry">
+          <figure class="slot" style="aspect-ratio: 4 / 3" aria-label="写真の枠"></figure>
+          <div class="entry-body">
+            <p class="entry-meta"><b>展示</b><span class="dummy">いつ・どこで</span></p>
+            <h3 class="entry-t dummy">ここに展示の名前</h3>
+            <p class="dummy">ここに説明が入ります。2〜3 行くらいの文になる想定で、文字の大きさと行の長さを見るための仮の文です。</p>
+          </div>
+        </article>
+      </div>
+    </div>
   </section>
-
-  <nav class="pager" aria-label="前後のページ">
-    <a href="about.html"><small>前へ</small>← 自己紹介</a>
-  </nav>
 </main>
 
-<footer>
-  <div class="wrap">
-    キャラクターの Live2D モデル：イラスト 多屋，モデリング 貓橋 AzuSa<br>
-    © 2026 遠藤 潤人
+<nav class="next wrap" aria-label="ほかのページ">
+  <ul class="rows">
+    <li><a class="row solo" href="about.html" style="--c: var(--pink)">
+      <span class="row-main"><small class="row-k">ほかのページ</small><span class="row-t">自己紹介</span></span>
+      <span class="go" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h15M13 6l6 6-6 6"/></svg></span>
+    </a></li>
+  </ul>
+</nav>
+
+<footer class="foot">
+  <div class="wrap foot-in">
+    <a class="brand" href="./"><span class="mark" aria-hidden="true"><i></i><i></i><i></i></span>遠藤 潤人</a>
+    <ul class="foot-nav"><li><a href="about.html">自己紹介</a></li><li><a href="works.html">活動</a></li></ul>
+    <p class="credit">キャラクターの Live2D モデル：イラスト 多屋，モデリング 貓橋 AzuSa</p>
+    <p class="copy">© 2026 遠藤 潤人</p>
   </div>
 </footer>
 </body>
