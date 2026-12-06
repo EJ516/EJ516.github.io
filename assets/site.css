@@ -13,6 +13,10 @@
   --pink: #ee6f96;
   --violet: #8876f2;
   --teal: #12a88a;
+  --p-blue: #2b55b8;
+  --p-gold: #8a6700;
+  --p-orange: #b95a17;
+  --p-green: #1f7d48;
   --f-jp: "Zen Kaku Gothic New", "Hiragino Sans", "Yu Gothic UI", "Meiryo", sans-serif;
   --f: "Montserrat", var(--f-jp);
   --gutter: clamp(20px, 5.4vw, 72px);
@@ -354,3 +358,16 @@ h1, h2, h3 { font-weight: 900; line-height: 1.2; letter-spacing: .01em; font-fea
     .photos figure, .hb { animation: rise linear both; animation-timeline: view(); animation-range: entry 0px entry 170px; }
   }
 }
+
+/* WISS のポスター 2 枚と、目指す 4 つ */
+.posters { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: clamp(12px, 2.4vw, 32px); }
+.posters figure { display: grid; gap: 8px; align-content: start; min-width: 0; }
+.posters a { display: block; border-radius: 10px; overflow: hidden; box-shadow: var(--sh); transition: transform .25s; }
+.posters a:hover { transform: translateY(-3px); }
+.posters img { display: block; width: 100%; height: auto; }
+@media (max-width: 559px) { .posters { grid-template-columns: minmax(0, 1fr); } }
+.layers.aims li { grid-template-columns: 7.4em 1fr; }
+.layers.aims b { justify-self: stretch; text-align: center; padding: 2px 10px; letter-spacing: .04em; }
+.layers li > span small { display: block; margin-top: 2px; }
+@media (max-width: 479px) { .layers.aims li { grid-template-columns: 1fr; gap: 8px; } .layers.aims b { justify-self: start; } }
+.layers li > span { word-break: auto-phrase; }

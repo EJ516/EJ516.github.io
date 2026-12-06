@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>WISS2026 デモ 3-B36 | 遠藤 潤人</title>
-<meta name="description" content="WISS2026 デモ発表 12/11（金）ブース 3-B36。AIキャラクターのためのリアルタイムなふるまい組み立てシステムの提案（遠藤 潤人，小野 良太）。">
+<meta name="description" content="WISS2026 デモ発表 12/11（金）ブース 3-B36。AIキャラクターのためのリアルタイムなふるまい組み立てシステムの提案（遠藤 潤人，小野 良太）。デモの動画・ポスター 2 枚・しくみ。">
 <meta property="og:type" content="article">
 <meta property="og:url" content="https://ej516.github.io/wiss2026/">
 <meta property="og:title" content="WISS2026 デモ 3-B36 | 遠藤 潤人">
@@ -57,7 +57,7 @@
     <div class="part-in">
       <div class="part-head"><h2>デモ</h2><span class="en">DEMO</span></div>
       <div class="part-body">
-        <p class="dummy">ここにデモの説明が入ります。2〜3 行くらいの文になる想定で、文字の大きさと行の長さを見るための仮の文です。</p>
+        <p>ブースでは、AI キャラクターにコメントを送ると、キャラクターが返事をしながら、そのふるまいをその場で組み立てます。中で何が選ばれたかは、横の画面で見られます。いろんなコメントを送って、いろんなふるまいを引き出してみてください。</p>
         <figure class="media">
           <div class="video">
             <video src="../assets/preview.mp4" poster="../assets/poster.jpg" controls muted playsinline preload="metadata" width="1280" height="720"></video>
@@ -68,17 +68,36 @@
     </div>
   </section>
 
+  <section class="part wrap" id="poster" style="--c: var(--teal)">
+    <div class="part-in">
+      <div class="part-head"><h2>ポスター</h2><span class="en">POSTER</span></div>
+      <div class="part-body">
+        <p>ブースに貼る A3 のポスター 2 枚です。1 枚目は目指している事、2 枚目はそのためにどう組み立てるかを書いています。画像を押すと、大きな画像が開きます。</p>
+        <div class="posters">
+          <figure>
+            <a href="../assets/poster_1_large.webp" target="_blank" rel="noopener"><img src="../assets/poster_1.webp" width="900" height="1273" alt="1 枚目のポスター。自然で多様なふるまいを目指して、リアルタイムで動く AI キャラクター。見え方・やり方・同時に・移り変わり の 4 つを、話しているその場で。" loading="lazy"></a>
+            <figcaption class="cap">1 枚目　目指している事</figcaption>
+          </figure>
+          <figure>
+            <a href="../assets/poster_2_large.webp" target="_blank" rel="noopener"><img src="../assets/poster_2.webp" width="900" height="1273" alt="2 枚目のポスター。本音・建て前・動作を重ねて、返事のたびに、その場で組み立てる。" loading="lazy"></a>
+            <figcaption class="cap">2 枚目　どう組み立てるか</figcaption>
+          </figure>
+        </div>
+      </div>
+    </div>
+  </section>
+
   <section class="part wrap" id="how" style="--c: var(--violet)">
     <div class="part-in">
       <div class="part-head"><h2>しくみ</h2><span class="en">HOW IT WORKS</span></div>
       <div class="part-body">
-        <p class="dummy">ここにしくみの説明が入ります。3〜4 行くらいの文になる想定で、文字の大きさと行の長さを見るための仮の文です。</p>
+        <p>ふるまいの出どころを、本音・建て前・動作 の 3 つに分けます。返事のたびに、3 つのそれぞれから選び、重ねて、その時の姿にします。同じ「驚く」でも、本音で驚くのと、驚いてみせるのとでは、見え方が変わります。</p>
         <div class="media">
-          <h3 class="sub">3 つの層から組み立てる</h3>
-          <ul class="layers">
-            <li style="--c: var(--pink)"><b>内的</b><span>気持ちと体 <small>感情・気分・体の感じ</small></span></li>
-            <li style="--c: var(--violet)"><b>外的</b><span>相手や場に対する構えと見せ方</span></li>
-            <li style="--c: var(--teal)"><b>行為</b><span>体やことばでする事</span></li>
+          <h3 class="sub">3 つに分けて、それぞれから選ぶ</h3>
+          <ul class="layers aims">
+            <li style="--c: var(--pink)"><b>本音</b><span>自然に出る状態 <small>例：驚く → 思わず、眉が上がる</small></span></li>
+            <li style="--c: var(--violet)"><b>建て前</b><span>建て前的な状態 <small>例：驚いてみせる → わざと、大きく目を見開く</small></span></li>
+            <li style="--c: var(--teal)"><b>動作</b><span>その時に出る動作 <small>例：あいさつ → 頭を下げる</small></span></li>
           </ul>
         </div>
         <figure class="media">
@@ -86,29 +105,39 @@
             <p class="pill say">こんにちは！</p>
             <div class="cards">
               <div class="card in">
-                <div class="hd">内的<small>緊張</small></div>
-                <img src="../assets/layer_0.webp" width="480" height="512" alt="内的の層だけの体。汗が浮かび、頬が赤い">
+                <div class="hd">本音<small>緊張する</small></div>
+                <img src="../assets/layer_0.webp" width="480" height="512" alt="本音だけの体。汗が浮かび、頬が赤い">
                 <div class="bits"><span class="bit" style="--i:0">+</span><span class="bit" style="--i:1">+</span><span class="bit" style="--i:2">+</span></div>
               </div>
               <div class="card out">
-                <div class="hd">外的<small>かわいく見せる</small></div>
-                <img src="../assets/layer_1.webp" width="480" height="512" alt="外的の層だけの体。目を細めてにっこりしている">
+                <div class="hd">建て前<small>かわいく見せる</small></div>
+                <img src="../assets/layer_1.webp" width="480" height="512" alt="建て前だけの体。目を細めてにっこりしている">
                 <div class="bits"><span class="bit" style="--i:3">+</span><span class="bit" style="--i:4">+</span></div>
               </div>
               <div class="card act">
-                <div class="hd">行為<small>挨拶</small></div>
-                <img src="../assets/layer_2.webp" width="480" height="512" alt="行為の層だけの体。お辞儀をしている">
+                <div class="hd">動作<small>あいさつ</small></div>
+                <img src="../assets/layer_2.webp" width="480" height="512" alt="動作だけの体。お辞儀をしている">
                 <div class="bits"><span class="bit" style="--i:5">+</span></div>
               </div>
             </div>
-            <p class="pill join">重ねて、1 つの振る舞いに</p>
+            <p class="pill join">重ねて、1 つのふるまいに</p>
             <div class="fig">
               <span class="arc a1"></span><span class="arc a2"></span><span class="arc a3"></span><span class="disc"></span>
-              <span class="cut"><img src="../assets/whole.webp" width="720" height="796" alt="3 つの層を重ねた体。汗をかき頬を赤くしながら、にっこりしている"></span>
+              <span class="cut"><img src="../assets/whole.webp" width="720" height="796" alt="3 つを重ねた体。汗をかき頬を赤くしながら、にっこりしている"></span>
             </div>
           </div>
-          <figcaption class="note">「+」1 つが、体の場所ごとの細かい振る舞い 1 つです。この図はデモプレビューの動画と同じ、説明のために作った見本で、システムが選んだ結果ではありません。</figcaption>
+          <figcaption class="note">「+」1 つが、体の場所ごとの細かいふるまい 1 つです。この図はデモプレビューの動画と同じ、説明のために作った見本で、システムが選んだ結果ではありません。</figcaption>
         </figure>
+        <div class="media">
+          <h3 class="sub">自然で多様にするための 4 つ</h3>
+          <ul class="layers aims">
+            <li style="--c: var(--p-blue)"><b>見え方</b><span>見え方を 3 つに分け、それぞれから選ぶ <small>同じふるまいが、出どころごとに違って見えるように</small></span></li>
+            <li style="--c: var(--p-gold)"><b>やり方</b><span>1 つのふるまいに、いくつものやり方を用意する <small>強くなるほど、動く所が 眉 → 目 → 口 と増える</small></span></li>
+            <li style="--c: var(--p-orange)"><b>同時に</b><span>3 つの中で組み合わせ、3 つをまたいで重ねる <small>重なったものどうしは、影響しあう。緊張していると、落ち着いてみせるのも、あいさつも、ぎこちなくなる</small></span></li>
+            <li style="--c: var(--p-green)"><b>移り変わり</b><span>区切りごとに、どこがどう動くかと、移る時間を持つ <small>「えっ？」→「うそ！」→「…ほんとに？」で、驚きの強さと動く所が変わっていく</small></span></li>
+          </ul>
+          <p class="note">返事のたびに、この 4 つをその場で組み立て直します。例は説明のために書いた見本で、システムが出した物ではありません。</p>
+        </div>
       </div>
     </div>
   </section>
