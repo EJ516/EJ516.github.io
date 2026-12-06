@@ -332,3 +332,25 @@ h1, h2, h3 { font-weight: 900; line-height: 1.2; letter-spacing: .01em; font-fea
 .foot-nav a { text-decoration: none; }
 .foot-nav a:hover { text-decoration: underline; text-underline-offset: 5px; }
 .credit, .copy { grid-column: 1 / -1; font-size: 12px; line-height: 1.8; color: var(--mut); }
+
+/* ---- 写真（中身を入れた時の形） ---- */
+.shot { display: grid; gap: 10px; min-width: 0; }
+.shot img { width: 100%; height: auto; border-radius: 18px; background: var(--soft); }
+.photos { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: clamp(14px, 2vw, 26px) clamp(10px, 1.6vw, 20px); margin-top: clamp(22px, 3vw, 36px); }
+.photos figure { display: grid; gap: 8px; align-content: start; min-width: 0; }
+.photos img { width: 100%; height: auto; border-radius: 14px; background: var(--soft); }
+@media (max-width: 899px) { .photos figure:first-child:nth-last-child(odd) { grid-column: 1 / -1; } }
+@media (min-width: 900px) { .photos { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
+.hobbies { display: grid; gap: clamp(26px, 3.4vw, 44px) clamp(18px, 2.6vw, 36px); }
+@media (min-width: 720px) { .hobbies { grid-template-columns: repeat(2, minmax(0, 1fr)); } .hb.wide { grid-column: 1 / -1; } }
+.hb { display: grid; gap: 12px; align-content: start; min-width: 0; padding-top: 16px; border-top: 1px solid var(--line); }
+.hb img { order: -1; width: 100%; height: auto; border-radius: 18px; background: var(--soft); margin-bottom: 4px; }
+.hb h3 { display: flex; align-items: center; gap: .5em; font-size: clamp(22px, 2.3vw, 28px); line-height: 1.4; }
+.hb h3::before { content: ""; flex: none; width: .5em; height: .5em; border-radius: 3px; background: var(--c, var(--teal)); transform: rotate(-12deg); }
+.hb p { font-size: clamp(16px, 1.4vw, 18px); line-height: 1.95; }
+.hb:has(img) { border-top: 0; padding-top: 0; }
+@media (prefers-reduced-motion: no-preference) {
+  @supports (animation-timeline: view()) {
+    .photos figure, .hb { animation: rise linear both; animation-timeline: view(); animation-range: entry 0px entry 170px; }
+  }
+}
